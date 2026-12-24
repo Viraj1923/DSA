@@ -72,6 +72,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1901-find-a-peak-element-ii](https://github.com/Viraj1923/DSA/tree/master/1901-find-a-peak-element-ii) |
 | [1991-find-the-middle-index-in-array](https://github.com/Viraj1923/DSA/tree/master/1991-find-the-middle-index-in-array) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Viraj1923/DSA/tree/master/2149-rearrange-array-elements-by-sign) |
+| [2273-find-resultant-array-after-removing-anagrams](https://github.com/Viraj1923/DSA/tree/master/2273-find-resultant-array-after-removing-anagrams) |
 | [2455-average-value-of-even-numbers-that-are-divisible-by-three](https://github.com/Viraj1923/DSA/tree/master/2455-average-value-of-even-numbers-that-are-divisible-by-three) |
 ## Two Pointers
 |  |
@@ -155,6 +156,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0992-subarrays-with-k-different-integers](https://github.com/Viraj1923/DSA/tree/master/0992-subarrays-with-k-different-integers) |
 | [1248-count-number-of-nice-subarrays](https://github.com/Viraj1923/DSA/tree/master/1248-count-number-of-nice-subarrays) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/Viraj1923/DSA/tree/master/1358-number-of-substrings-containing-all-three-characters) |
+| [2273-find-resultant-array-after-removing-anagrams](https://github.com/Viraj1923/DSA/tree/master/2273-find-resultant-array-after-removing-anagrams) |
 ## Sorting
 |  |
 | ------- |
@@ -170,6 +172,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0451-sort-characters-by-frequency](https://github.com/Viraj1923/DSA/tree/master/0451-sort-characters-by-frequency) |
 | [0455-assign-cookies](https://github.com/Viraj1923/DSA/tree/master/0455-assign-cookies) |
 | [0853-car-fleet](https://github.com/Viraj1923/DSA/tree/master/0853-car-fleet) |
+| [2273-find-resultant-array-after-removing-anagrams](https://github.com/Viraj1923/DSA/tree/master/2273-find-resultant-array-after-removing-anagrams) |
 ## Quicksort
 |  |
 | ------- |
@@ -299,6 +302,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/Viraj1923/DSA/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/Viraj1923/DSA/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1903-largest-odd-number-in-string](https://github.com/Viraj1923/DSA/tree/master/1903-largest-odd-number-in-string) |
+| [2273-find-resultant-array-after-removing-anagrams](https://github.com/Viraj1923/DSA/tree/master/2273-find-resultant-array-after-removing-anagrams) |
 | [3211-generate-binary-strings-without-adjacent-zeros](https://github.com/Viraj1923/DSA/tree/master/3211-generate-binary-strings-without-adjacent-zeros) |
 ## Stack
 |  |
