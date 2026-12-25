@@ -74,6 +74,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2149-rearrange-array-elements-by-sign](https://github.com/Viraj1923/DSA/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2273-find-resultant-array-after-removing-anagrams](https://github.com/Viraj1923/DSA/tree/master/2273-find-resultant-array-after-removing-anagrams) |
 | [2455-average-value-of-even-numbers-that-are-divisible-by-three](https://github.com/Viraj1923/DSA/tree/master/2455-average-value-of-even-numbers-that-are-divisible-by-three) |
+| [2562-find-the-array-concatenation-value](https://github.com/Viraj1923/DSA/tree/master/2562-find-the-array-concatenation-value) |
 ## Two Pointers
 |  |
 | ------- |
@@ -101,6 +102,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0876-middle-of-the-linked-list](https://github.com/Viraj1923/DSA/tree/master/0876-middle-of-the-linked-list) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/Viraj1923/DSA/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Viraj1923/DSA/tree/master/2149-rearrange-array-elements-by-sign) |
+| [2562-find-the-array-concatenation-value](https://github.com/Viraj1923/DSA/tree/master/2562-find-the-array-concatenation-value) |
 ## Math
 |  |
 | ------- |
@@ -226,6 +228,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0735-asteroid-collision](https://github.com/Viraj1923/DSA/tree/master/0735-asteroid-collision) |
 | [0844-backspace-string-compare](https://github.com/Viraj1923/DSA/tree/master/0844-backspace-string-compare) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Viraj1923/DSA/tree/master/2149-rearrange-array-elements-by-sign) |
+| [2562-find-the-array-concatenation-value](https://github.com/Viraj1923/DSA/tree/master/2562-find-the-array-concatenation-value) |
 ## Union-Find
 |  |
 | ------- |
