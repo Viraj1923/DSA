@@ -63,6 +63,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0992-subarrays-with-k-different-integers](https://github.com/Viraj1923/DSA/tree/master/0992-subarrays-with-k-different-integers) |
 | [1004-max-consecutive-ones-iii](https://github.com/Viraj1923/DSA/tree/master/1004-max-consecutive-ones-iii) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/Viraj1923/DSA/tree/master/1011-capacity-to-ship-packages-within-d-days) |
+| [1051-height-checker](https://github.com/Viraj1923/DSA/tree/master/1051-height-checker) |
 | [1248-count-number-of-nice-subarrays](https://github.com/Viraj1923/DSA/tree/master/1248-count-number-of-nice-subarrays) |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/Viraj1923/DSA/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/Viraj1923/DSA/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
@@ -174,6 +175,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0451-sort-characters-by-frequency](https://github.com/Viraj1923/DSA/tree/master/0451-sort-characters-by-frequency) |
 | [0455-assign-cookies](https://github.com/Viraj1923/DSA/tree/master/0455-assign-cookies) |
 | [0853-car-fleet](https://github.com/Viraj1923/DSA/tree/master/0853-car-fleet) |
+| [1051-height-checker](https://github.com/Viraj1923/DSA/tree/master/1051-height-checker) |
 | [2273-find-resultant-array-after-removing-anagrams](https://github.com/Viraj1923/DSA/tree/master/2273-find-resultant-array-after-removing-anagrams) |
 ## Quicksort
 |  |
@@ -185,6 +187,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/Viraj1923/DSA/tree/master/0075-sort-colors) |
+| [1051-height-checker](https://github.com/Viraj1923/DSA/tree/master/1051-height-checker) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -500,4 +503,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2807-insert-greatest-common-divisors-in-linked-list](https://github.com/Viraj1923/DSA/tree/master/2807-insert-greatest-common-divisors-in-linked-list) |
+## Counting Sort
+|  |
+| ------- |
+| [1051-height-checker](https://github.com/Viraj1923/DSA/tree/master/1051-height-checker) |
 <!---LeetCode Topics End-->
