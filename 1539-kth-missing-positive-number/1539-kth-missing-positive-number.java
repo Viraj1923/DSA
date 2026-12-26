@@ -1,19 +1,22 @@
 class Solution {
     public int findKthPositive(int[] arr, int k) {
-        int l=0;
-        int r=arr.length-1;
+        int count = 0;
+        Set<Integer> set = new HashSet<>();
 
-        while(l<=r){
-            int mid=l+(r-l)/2;
+        for (int i : arr) {
+            set.add(i);
+        }
 
-            int missing=arr[mid]-(mid+1);
-            if(k<=missing){
-                r=mid-1;
-            }else{
-                l=mid+1;
+        for (int i = 1; i <= arr[arr.length - 1]; i++) {
+            if (!set.contains(i)) {
+                count++;
+            }
+
+            if (count == k) {
+                return i;
             }
         }
 
-        return l+k;
+        return arr[arr.length - 1] + (k - count);
     }
 }
